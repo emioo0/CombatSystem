@@ -1,0 +1,18 @@
+name: CombatSystem
+version: '1.0.0'
+main: de.emilio.combatSystem.Main
+api-version: '1.21'
+author: Enox Studio
+website: https://enox-studio.de
+commands:
+  combat:
+    description: Combat-System Verwaltung
+    usage: /combat <pvpon|pvpoff|reload|help>
+    permission: combatsystem.use
+permissions:
+  combatsystem.use:
+    description: Basisnutzung des /combat Befehls (Hilfe ansehen)
+    default: true
+  combatsystem.admin:
+    description: PvP umschalten & Reload
+    default: op
