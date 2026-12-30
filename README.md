@@ -54,4 +54,4 @@ The plugin jar is created in `target/`.
 
 ---
 
-Made by [NERLIX Studio](https://nerlix-studio.de)
+Made by [Enrox Studio](https://github.com/emioo0)
